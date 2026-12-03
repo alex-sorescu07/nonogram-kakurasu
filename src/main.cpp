@@ -1,5 +1,8 @@
 #include <iostream>
 #include <string>
+#include "kakurasu.h"
+#include "nonogram.h"
+
 
 int main() {
     std::string line;
