@@ -1,9 +1,6 @@
 #include <iostream>
 #include <string>
 
-void playNonogram();
-void playKakurasu();
-
 int main() {
     std::string line;
     while (true) {
