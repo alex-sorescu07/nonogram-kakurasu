@@ -11,7 +11,7 @@
 using namespace std;
 
 namespace {
-constexpr int N = 15;
+constexpr int N = 6;
 using Grid = array<array<bool, N>, N>;
 using Counts = array<int, N>;
 mt19937 rng{random_device{}()};
@@ -99,18 +99,18 @@ Puzzle generate() {
     Puzzle p;
     Grid& g = p.solution;
 
-    int s = rnd(2, 5);
+    int s = 2;
     Box square = randomBox(s, s);
     fillBox(g, square);
 
     int h, w;
-    do { h = rnd(1, 7); w = rnd(1, 7); } while (h == w);
+    do { h = rnd(1, 4); w = rnd(1, 4); } while (h == w);
     Box rect;
     do { rect = randomBox(h, w); } while (!apart(square, rect));
     fillBox(g, rect);
 
     // casute negre in plus, care nu ating nimic deja negru
-    int extras = rnd(6, 16);
+    int extras = rnd(1, 3);
     for (int tries = 0; tries < 500 && extras > 0; ++tries) {
         int r = rnd(0, N - 1), c = rnd(0, N - 1);
         if (!hasBlackNear(g, r, c)) { g[r][c] = true; --extras; }
