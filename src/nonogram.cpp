@@ -233,7 +233,7 @@ void print(const Puzzle& p, const Grid& cur) {
 }
 }  // namespace
 
-void playLits() {
+void playNonogram() {
     cout << "\nSe genereaza puzzle-ul...\n";
     Puzzle p = generate();
     Grid cur{};

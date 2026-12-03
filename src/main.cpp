@@ -8,7 +8,7 @@ int main() {
     std::string line;
     while (true) {
         std::cout << "\n=== PUZZLE GAME ===\n"
-                  << "1. Nonogram (15x15)\n"
+                  << "1. LITS\n"
                   << "2. Kakurasu (4x4)\n"
                   << "0. Iesire\n> ";
         if (!std::getline(std::cin, line)) break;
